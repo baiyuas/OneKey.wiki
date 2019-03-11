@@ -1,7 +1,7 @@
 ## OneKey使用
 
-* ## [一键分享](https://github.com/baiyuas/OneKey/wiki/OneKey一键分享)
-* ## [一键登录](https://github.com/baiyuas/OneKey/wiki/OneKey一键分享)
+* ### [一键分享](https://github.com/baiyuas/OneKey/wiki/OneKey一键分享)
+* ### [一键登录](https://github.com/baiyuas/OneKey/wiki/OneKey一键分享)
 
 ## 各平台集成教程
 
