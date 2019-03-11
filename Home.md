@@ -1,1 +1,8 @@
-Welcome to the OneKey wiki!
+欢迎阅读OneKey Wiki!
+
+OneKey集成了微信,QQ,微博,支付宝,钉钉等。
+
+支持一键分享到微信,QQ,微博,支付宝,钉钉。
+支持一键登录微信,QQ,微博
+支持一键微信、支付宝支付
+
